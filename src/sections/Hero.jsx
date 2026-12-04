@@ -58,9 +58,9 @@ function Hero() {
         {/* ===== IMAGE : au MILIEU sur mobile, à DROITE sur desktop ===== */}
         <div className="relative flex justify-center items-center order-2 lg:order-2">
           <img
-            src={photoProfil}
-            alt="Mamady Fangamou - Développeur Web"
-            className="w-full max-w-[600px] h-auto object-contain -mt-7 md:-mt-1 -ml-10 md:-ml-8 lg:ml-0"
+               src={photoProfil}
+               alt="Mamady Fangamou - Développeur Web"
+               className="w-full max-w-[500px] h-auto object-contain -mt-4 md:mt-0 mx-auto"
           />
         </div>
 
@@ -71,7 +71,6 @@ function Hero() {
             className="flex items-center gap-2 bg-primary text-white text-sm font-medium px-6 py-3 rounded-full hover:bg-primary-dark transition-colors shadow-lg shadow-blue-200"
           >
             Voir mes projets
-            <span>→</span>
           </a>
           <a
             href="/CV_FANGAMOU.pdf"

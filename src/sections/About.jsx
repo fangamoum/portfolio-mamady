@@ -90,7 +90,7 @@ function About() {
           {cards.map((card, index) => (
             <div
               key={index}
-              className="bg-white border border-gray-100 rounded-2xl p-5 hover:shadow-lg hover:border-blue-100 hover:-translate-y-0.5 transition-all duration-300"
+              className="bg-white border border-gray-100 rounded-2xl p-5 "
             >
               <div className="w-10 h-10 flex items-center justify-center text-primary mb-3">
                 {card.icon}

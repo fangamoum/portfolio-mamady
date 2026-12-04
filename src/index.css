@@ -4,8 +4,32 @@
 @tailwind components;
 @tailwind utilities;
 
+html,
 body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  overflow-x: hidden;
+  max-width: 100%;
   font-family: 'Inter', sans-serif;
   color: #1F2937;
   background-color: #FFFFFF;
+}
+
+/* Empêche tout élément de dépasser */
+#root {
+  overflow-x: hidden;
+  width: 100%;
+}
+
+/* Compense la hauteur du header sticky lors du scroll vers une ancre */
+section[id] {
+  scroll-margin-top: 80px;
 }

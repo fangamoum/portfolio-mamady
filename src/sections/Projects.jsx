@@ -3,7 +3,7 @@ import imgMissGuinee from '../assets/miss-guinee.jpg'
 import imgMaVille from '../assets/maville.png'
 import imgGssiEdu from '../assets/gssi-edu.jpeg'
 import imgNetForm from '../assets/netform.png'
-import imgArlesRa from '../assets/arles-ra.png'
+import imgArlesRa from '../assets/arlens.jpg'
 import imgLaguineka from '../assets/laguineka.png'
 import imgAccessScolaire from '../assets/access.png'
 import imgGristConges from '../assets/grist.png'
@@ -19,15 +19,15 @@ function Projects() {
       title: 'Miss Guinée en Devenir',
       description: "Site vitrine pour la formation et l'accompagnement des futures Miss guinéennes.",
       image: imgMissGuinee,
-      tags: ['React', 'TypeScript', 'GitHub Pages'],
-      link: 'https://fangamoum.github.io/missguide/',
+      tags: ['JavaScript', 'HTML/CSS', 'GitHub'],
+      link: 'https://fangamoum.github.io/missguidev/',
       type: 'web',
     },
     {
       title: 'MaVille',
       description: "Application web qui permet de rechercher une ville en France et d'obtenir ses informations principales ainsi que la météo en temps réel.",
       image: imgMaVille,
-      tags: ['React', 'JavaScript', 'API Météo'],
+      tags: ['JavaScript', 'webpack', 'API Météo'],
       link: 'https://fangamoum.github.io/maVille/',
       type: 'web',
     },
@@ -35,7 +35,7 @@ function Projects() {
       title: 'GSSI-EDU',
       description: "Application web de gestion scolaire : suivi des élèves, notes, absences et administration.",
       image: imgGssiEdu,
-      tags: ['Laravel', 'PHP', 'MySQL'],
+      tags: ['Laravel', 'PHP', 'MySQL','Blade'],
       link: 'https://gssi-edu.com/',
       type: 'web',
     },
@@ -43,24 +43,23 @@ function Projects() {
       title: 'NetForm',
       description: "Application web pour l'étude et la préparation aux certifications CCNA : cours, ateliers et quiz interactifs.",
       image: imgNetForm,
-      tags: ['Laravel', 'PHP', 'MySQL'],
+      tags: ['Laravel', 'PHP', 'MySQL','Blade'],
       link: 'https://www.netform.fr',
       type: 'web',
     },
     {
-      title: 'Arles en Réalité Augmentée',
+      title: 'Arlens',
       description: "Sur les traces du passé photographique d'Arles en réalité augmentée (SAE 2026).",
       image: imgArlesRa,
-      tags: ['React', 'AR', 'Web'],
-      link: null,
+      tags: ['React', 'MySQL', 'Web','PWA'],
+      link: 'https://www.arlens.fr',
       type: 'web',
-      inProgress: true,
     },
     {
       title: 'LAGUINEKA',
       description: "Application mobile Expo pour connecter les utilisateurs autour de services et d'opportunités.",
       image: imgLaguineka,
-      tags: ['Expo', 'React Native', 'Firebase'],
+      tags: ['Expo', 'React Native', 'PosgreSql'],
       link: null,
       type: 'web',
       inProgress: true,
@@ -169,7 +168,7 @@ function Projects() {
           {filteredProjects.map((project, index) => (
             <div
               key={index}
-              className="relative bg-white border border-gray-100 rounded-2xl p-4 hover:shadow-lg hover:border-blue-100 hover:-translate-y-1 transition-all duration-300 flex flex-col"
+              className="relative bg-white border border-gray-100 rounded-2xl p-4 flex flex-col"
             >
               {/* Badge "En cours" pour les projets web non finis */}
               {project.inProgress && (
@@ -247,7 +246,6 @@ function Projects() {
                     <line x1="10" x2="21" y1="14" y2="3"/>
                   </svg>
                   Voir le projet
-                  <span>→</span>
                 </a>
               )}
 
